@@ -1,0 +1,12 @@
+nombre = input ("Ingresar nombre de usuario: ")
+print ("Hola", nombre)
+tiempo1 = float(input ("horas dedicadas a redes sociales: "))
+tiempo2 = float(input ("horas dedicadas a mensajería: "))
+tiempo3 = float(input ("horas dedicadas a series: "))
+tiempo4 = float(input ("horas dedicadas a videos: "))
+tiempo5 = float(input ("horas dedicadas a videojuegos: "))
+total = (tiempo1+tiempo2+tiempo3+tiempo4+tiempo5)
+print ("tu tiempo total es: ", total)
+porcentaje = total/24*100
+print ("Tu porcentaje total de horas es: ", porcentaje,"%")
+print ("Adios", nombre)
