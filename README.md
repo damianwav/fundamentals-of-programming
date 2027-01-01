@@ -1,5 +1,5 @@
 # fundamentals-of-programming
-ode and exercises from my **Fundamentals of Programming** class at Tecmilenio.
+Code and exercises from my **Fundamentals of Programming** class at Tecmilenio.
 
 ## Files
 
